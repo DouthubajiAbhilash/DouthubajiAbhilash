@@ -17,8 +17,20 @@
 
 ## 🏫 Education
 
-🎓 **B.Tech – CSE (AI & ML)**  
-Kakatiya Institute of Technology & Science (KITSW)
+### 🎓 B.Tech – CSE (AI & ML)
+Kakatiya Institute of Technology & Science (KITSW), Warangal, Telangana  
+2024 – Present  
+**Current CGPA:** 9.5
+
+### 📘 Intermediate – MPC
+Resonance Junior College, Patancheruvu, Nandigama, Telangana  
+2022 – 2024  
+**Marks:** 982/1000
+
+### 🏫 SSC – TG State Board
+Vishwashanthi High School, Rampet, Kazipet, Telangana  
+Passed in 2022  
+**CGPA:** 9.8
 
 ---
 
